@@ -53,12 +53,10 @@
 
 ---
 
-## 🔥 $$\color{#F0883E}\text{Contribution Graph}$$
-<div align="center">
+![GitHub Flex](https://shields.io)
+![Internals Problem](https://shields.io)
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=Manojkrishna27&theme=github-compact)
 
-</div>
 
 <!--- Proudly created with GPRM ( https://gprm.itsvg.in ) --->
 
