@@ -56,7 +56,7 @@
 <p>
   <img src="https://skillicons.dev/icons?i=aws,vercel,docker,linux" alt="Cloud & DevOps" />
   <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="48" height="48" alt="Wireshark" />
-  <img src="https://avatars.githubusercontent.com/u/1700390?s=200&v=4" width="48" height="48" alt="GNS3" />
+ <img src="https://raw.githubusercontent.com/GNS3/gns3-gui/master/resources/images/gns3_icon_256x256.png" width="48" height="48" alt="GNS3" />
 </p>
 
 ### **Tools & Editors**
