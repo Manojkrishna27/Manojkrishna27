@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # $$\text{Hi I'm } \color{#58A6FF}\text{Manojkrishna}$$
 
@@ -17,6 +17,7 @@
 ---
 
 ## 🌐 Socials
+
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/krish_mk_1)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manoj-krishna-m/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manojkrishna2725@gmail.com)
@@ -26,49 +27,70 @@
 
 # 💻 $$\color{#3FB950}\text{Tech Stack}$$
 
-### **Languages**
+### 🧠 Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,js,html,css" alt="Languages" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-### **Frontend & Design**
+### 🎨 Frontend & Design
+
 <p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,figma" alt="Frontend & Design" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="48" height="48" alt="Canva" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
 
-### **Backend & Databases**
+### ⚙️ Backend & Databases
+
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,nginx,mysql,redis" alt="Backend & Databases" />
-  <img src="https://cdn.simpleicons.org/gunicorn/499848" width="48" height="48" alt="Gunicorn" />
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/white" width="48" height="48" alt="JWT" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
-### **AI & Vector Search**
+### 🤖 AI & Vector Search
+
 <p>
-  <img src="https://cdn.simpleicons.org/openai/white" width="48" height="48" alt="LLM" />
-  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="48" height="48" alt="RAG" />
-  <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/llamaindex-color.png" width="48" height="48" alt="LlamaIndex" />
-  <img src="https://avatars.githubusercontent.com/u/73504361?s=200&v=4" width="48" height="48" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LlamaIndex-6B4EFF?style=for-the-badge&logo=llamaindex&logoColor=white" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
 </p>
 
-### **Cloud, DevOps & Networking**
+### ☁️ Cloud, DevOps & Networking
+
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,vercel,docker,linux" alt="Cloud & DevOps" />
-  <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="48" height="48" alt="Wireshark" />
- <img src="https://raw.githubusercontent.com/GNS3/gns3-gui/master/resources/images/gns3_icon_256x256.png" width="48" height="48" alt="GNS3" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/GNS3-3B82F6?style=for-the-badge&logo=gns3&logoColor=white" />
 </p>
 
-### **Tools & Editors**
+### 🛠️ Tools & Editors
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools & Editors" />
-  <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/cursor.png" width="48" height="48" alt="Cursor" />
-  <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
 ---
 
 # 🏆 $$\color{#FFA116}\text{LeetCode Stats}$$
+
 <div align="center">
 
 [![LeetCode Stats](https://www.readmecodegen.com/api/leetcode-stats?username=Manojkrishna-27&theme=github_dark)](https://leetcode.com/u/Manojkrishna-27/)
